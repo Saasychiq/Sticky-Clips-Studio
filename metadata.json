@@ -1,0 +1,8 @@
+{
+  "name": "Sticky Clips Studio",
+  "description": "Generate compelling Etsy listing videos from product photos and text prompts, with optional voiceover and video editing capabilities.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
